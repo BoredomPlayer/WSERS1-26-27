@@ -1,0 +1,32 @@
+#main-menu{
+    display: inline-flex;
+    list-style: none;
+    width: 100%;
+    justify-content: space-between;
+    border: 25px solid #77e755;
+    border-radius: 25px;
+    padding: 20px;
+    width: 50%;
+    height: 20px;
+    background-color: #77e755;
+}
+
+nav ul li:hover{
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #77e755;
+
+}
+
+#language-menu{
+    display: inline-flex;
+    justify-content: space-between;
+    list-style: none;
+    height: 20px;
+    width: 20%;
+    border: 25px solid #77e755;
+    border-radius: 25px;
+    padding: 20px;
+    background-color: #77e755;
+}
