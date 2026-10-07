@@ -9,14 +9,14 @@
 <body>
     <nav>
         <ul id="main-menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="products.html">Products</a></li>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.php">About</a></li>
+            <li><a href="contact.php">Contact</a></li>
+            <li><a href="products.php">Products</a></li>
         </ul>
         <ul id="language-menu">
-            <li><a href="index.html">English</a></li>
-            <li><a href="index-de.html">Deutsch</a></li>
+            <li><a href="index.php">English</a></li>
+            <li><a href="index-de.php">Deutsch</a></li>
         </ul>
     </nav>
     <h1>Welcome to Our Website</h1>
