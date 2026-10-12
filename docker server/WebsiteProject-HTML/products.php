@@ -7,19 +7,18 @@
     <link href="mystyles.css" rel="stylesheet">
 </head>
 <body>
-    <nav>
-        <ul id="main-menu">
-            <li><a href="index.php">Home</a></li>
-            <li><a href="about.php">About</a></li>
-            <li><a href="contact.php">Contact</a></li>
-            <li><a href="products.php">Products</a></li>
-        </ul>
-        <ul id="language-menu">
-            <li><a href="index.php">English</a></li>
-            <li><a href="index-de.php">Deutsch</a></li>
-        </ul>
-    </nav>
+<?php
+include_once("commonfile.php");
+navigationBarEN();
+?>
     <h1>Our Products</h1>
     <p>This is the products page of our website. Explore our range of high-quality products designed to meet your needs.</p>
+    <?php
+    for ($i=1;$i<3;$i++){
+    ?>
+    <img id="product" src="images/jeans.webp" height="120px" width="80px">
+    <?php
+    }
+    ?>
 </body>
 </html>
