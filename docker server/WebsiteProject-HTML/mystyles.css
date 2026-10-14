@@ -3,18 +3,25 @@
     list-style: none;
     width: 100%;
     justify-content: space-between;
-    border: 25px solid #ffffff;
+    border: 25px solid #77e755;
     border-radius: 25px;
     padding: 20px;
     width: 50%;
     height: 20px;
-    background-color: #ffffff;
+    background-color: #77e755;
+    text-decoration: none;
 }
 
 nav ul li:hover{
     font-size: 16.265px;
     font-weight: bold;
-    color: #ffffff;
+    color: #77e755;
+    text-decoration: none;
+}
+
+nav ul li{
+    text-decoration: none;
+    color:black;
 }
 
 #language-menu{
@@ -27,6 +34,7 @@ nav ul li:hover{
     border-radius: 25px;
     padding: 20px;
     background-color: #77e755;
+    text-decoration: none;
 }
 
 
@@ -37,4 +45,16 @@ nav ul li:hover{
     height: 130px;
     width: 130px;
     border-radius: 20px;
+}
+
+.active {
+    font-size: 17px;
+    color: yellow;
+    text-decoration: none;
+}
+
+.inactive{
+ font-size: 16.265px;
+ color:black;
+ text-decoration: none;
 }
