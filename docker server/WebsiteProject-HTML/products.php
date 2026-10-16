@@ -14,11 +14,25 @@ navigationBar("Products","EN");
     <h1>Our Products</h1>
     <p>This is the products page of our website. Explore our range of high-quality products designed to meet your needs.</p>
     <?php
-    for ($i=1;$i<3;$i++){
+    $Products=["Jeans","Shorts","Socks","T-Shirt","Hoodie","Cowboy Hat"];
+    $ProductsSRC=["images/jeans.webp","images/Shorts.jpg","images/Socks.webp","images/T-Shirt.jpg","images/Hoodie.webp","images/Cowboy-Hat.webp"];
+    $ProductsPrice=[29.99, 24.99, 9.99, 19.99,34.99, 54.99];
     ?>
-    <img id="product" src="images/jeans.webp" height="120px" width="80px">
+    <div class="AllItems">
     <?php
-    }
+    for ($i=1;$i<count($Products);$i++)
+        {
     ?>
+    <div id="product">
+    <p><?= $Products[$i]?></p>
+    
+    <img src=<?= $ProductsSRC[$i]?>>
+
+    <p>$<?= $ProductsPrice[$i]?></p>
+    </div>
+    <?php
+        }
+    ?>
+    </div>
 </body>
 </html>
