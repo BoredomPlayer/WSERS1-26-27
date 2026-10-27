@@ -23,7 +23,8 @@ $heights =["Valerii"=>181,
            "Anastasiia"=>170,
            "Thomas"=>175,
            "Artur"=>159,
-           "Violetta"=>160];
+           "Violetta"=>160,
+           "David"=>120];
 
 $heights["Thomas"]=180;
 $heights["Artur"]=175;
@@ -38,6 +39,9 @@ $count++;
   </tr>
 
  <?php   
+};
+if (isset($heights["David"])){
+  echo ($heights["David"]);
 };
   ?>
 </table>

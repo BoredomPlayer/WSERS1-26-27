@@ -11,7 +11,24 @@
 include_once("commonfile.php");
 navigationBar("Contact","EN");
 ?>
-    <h1>Contact Us</h1>
+    
+<?php 
+if (isset($_GET['name'])) {
+    echo"<h1>Welcome, " . $_GET['name']."!</h1>
+    <h1>Your problem has been duly noted.</h1>
+    <h1>I have better things to do than fix your nitpickings...</h1>";
+    echo '<input type="button" value="Back" onclick="history.back()">';
+}
+else {
+    echo 
+    '<h1>Contact Us</h1>
     <p>This is the contact page of our website. If you have any questions or need assistance, please feel free to reach out to us using the contact form below or through the provided contact information. We are here to help and look forward to hearing from you.</p>
+    <h1>Contact Form</h1>
+    <h2>Please type in your name:</h2>
+    <form method="GET" action="contact.php">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="submit" value="Submit">
+    </form>';}
+    ?>
 </body>
 </html>
