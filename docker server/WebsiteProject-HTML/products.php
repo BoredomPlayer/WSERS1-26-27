@@ -18,17 +18,16 @@ navigationBar("Products","EN");
     $ProductsSRC=["images/jeans.webp","images/Shorts.jpg","images/Socks.webp","images/T-Shirt.jpg","images/Hoodie.webp","images/Cowboy-Hat.webp"];
     $ProductsPrice=[29.99, 24.99, 9.99, 19.99,34.99, 54.99];
     ?>
+
     <div class="AllItems">
     <?php
     for ($i=1;$i<count($Products);$i++)
         {
     ?>
     <div id="product">
-    <p><?= $Products[$i]?></p>
-    
-    <img src=<?= $ProductsSRC[$i]?>>
-
-    <p>$<?= $ProductsPrice[$i]?></p>
+    <div><?= $Products[$i]?></div>
+    <img src="<?= $ProductsSRC[$i]?>" alt="<?= $Products[$i]?>" width="320px" height="320px">
+    <div>$<?= $ProductsPrice[$i]?></div>
     </div>
     <?php
         }
