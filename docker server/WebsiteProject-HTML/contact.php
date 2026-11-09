@@ -16,9 +16,9 @@ navigationBar("Contact","EN");
 if (isset($_GET['name'])) {
     echo"<h1>Welcome, " . $_GET['name']."!</h1>
     <h1>Your problem has been duly noted.</h1>
-    <h1>I have better things to do than fix your nitpickings...</h1>";
-    echo '<input type="button" value="Back" onclick="history.back()">';
-}
+    <h1>I have better things to do than fix your issues, like... \n" . '"'. $_GET['message'] . '"'. "</h1>";
+    echo '<input type="button" value="Back" onclick="history.back()">';}
+
 else {
     echo 
     '<h1>Contact Us</h1>
@@ -27,6 +27,8 @@ else {
     <h2>Please type in your name:</h2>
     <form method="GET" action="contact.php">
         <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="message" placeholder="Your Message" maxlength="120" required>
         <input type="submit" value="Submit">
     </form>';}
     ?>

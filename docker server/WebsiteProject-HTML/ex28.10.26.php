@@ -8,15 +8,15 @@
 <body>
     <style>
         .box{
-            height: 10px;
-            width: 10px;
+            height: 30px;
+            width: 30px;
             margin: 2px;
         }
         .blue{
             background-color: blue;
         }
         .yellow{
-            background-color: black;
+            background-color: red;
         }
     </style>
 
@@ -28,16 +28,17 @@
     <input type="button" value="Back" onclick="history.back()">
     <?php
     $x = 0;
+    print(((int)($_GET['numB']). " blue " . (int)($_GET['numY']). " black"));
     if((int)($_GET['numB'])<(int)($_GET['numY'])){  
 
     for ($i = 0; $i < (int)($_GET['numY'] ?? 0); $i++) {
           ?>
         <div class="yellow box"></div>
 <?php
-    if ($x != (int)($_GET['numB'])){
+    if ($x < (int)($_GET['numB'])){
         ?>
         <div class="blue box"></div>
-    <?php
+        <?php $x++; 
     }
     }
     }
@@ -46,11 +47,10 @@
         ?>
         <div class="blue box"></div>
 <?php
-    if ($x != (int)($_GET['numY'])){
+    if ($x < (int)($_GET['numY'])){
         ?>
         <div class="yellow box"></div>
-    <?php
-    $x++;
+        <?php $x++; 
     }
     }
     }
