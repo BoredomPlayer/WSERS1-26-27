@@ -1,4 +1,33 @@
    <?php
+
+$lang="EN";
+
+if(isset($_GET['lang'])){ 
+    $lang=$_GET['lang'];
+}
+
+$Translations = [];
+
+$fileTranslations = fopen("Language.csv", "r");
+while (!feof($fileTranslations)) {
+    $anotherLineOfText = fgets($fileTranslations);
+    $oneLineArray = explode(";", $anotherLineOfText);
+
+    if (count($oneLineArray) == 3) {
+    if ($lang=="EN"){
+        $Translations[$oneLineArray[0]] = $oneLineArray[1];
+    } else {
+        $Translations[$oneLineArray[0]] = $oneLineArray[2];
+    }
+  }
+}
+
+
+
+
+
+?>
+<?php
         function navigationBar($location,$language)
         {
             ?>
