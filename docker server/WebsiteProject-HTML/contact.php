@@ -21,14 +21,14 @@ if (isset($_GET['name'])) {?>
 
 else {?>
 
-    <h1><?= $translations['ContactPageIntro'] ?></h1>
-    <p><?= $translations['ContactPageInfo'] ?></p>
-    <h1><?= $translations['ContactPageFormStart'] ?></h1>
-    <h2><?= $translations['ContactPageFormName'] ?></h2>
+    <h1><?= $Translations['ContactPageIntro'] ?></h1>
+    <p><?= $Translations['ContactPageInfo'] ?></p>
+    <h1><?= $Translations['ContactPageFormStart'] ?></h1>
+    <h2><?= $Translations['ContactPageFormName'] ?></h2>
     <form method="GET" action="contact.php">
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <input type="text" name="message" placeholder="Your Message" maxlength="120" required>
+        <input type="text" name="name" placeholder="<?= $Translations['ContactPageFormNamePH'] ?>" required>
+        <input type="email" name="email" placeholder="<?= $Translations['ContactPageFormEmailPH'] ?>" required>
+        <input type="text" name="message" placeholder="<?= $Translations['ContactPageFormMessagePH'] ?>" maxlength="120" required>
         <input type="submit" value="Submit">
     </form> <?php }
     ?>

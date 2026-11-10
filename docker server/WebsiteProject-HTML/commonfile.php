@@ -8,19 +8,22 @@ if(isset($_GET['lang'])){
 
 $Translations = [];
 
-$fileTranslations = fopen("Language.csv", "r");
-while (!feof($fileTranslations)) {
-    $anotherLineOfText = fgets($fileTranslations);
-    $oneLineArray = explode(";", $anotherLineOfText);
-
-    if (count($oneLineArray) == 3) {
-    if ($lang=="EN"){
-        $Translations[$oneLineArray[0]] = $oneLineArray[1];
-    } else {
-        $Translations[$oneLineArray[0]] = $oneLineArray[2];
-    }
-  }
+$fileTranslations = fopen(__DIR__ . "/Language.csv", "r");
+if ($fileTranslations === false) {
+    throw new RuntimeException("Unable to open Language.csv");
 }
+
+fgetcsv($fileTranslations, 0, ";", '"', "");
+$languageColumn = strtoupper($lang) == "EN" ? 1 : 2;
+while (($oneLineArray = fgetcsv($fileTranslations, 0, ";", '"', "")) !== false) {
+    if (count($oneLineArray) >= 3 && isset($oneLineArray[$languageColumn])) {
+        $key = trim($oneLineArray[0]);
+        if ($key !== "") {
+            $Translations[$key] = $oneLineArray[$languageColumn];
+        }
+    }
+}
+fclose($fileTranslations);
 
 
 
