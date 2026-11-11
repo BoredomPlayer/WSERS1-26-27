@@ -9,7 +9,7 @@
 <body>
 <?php
 include_once("commonfile.php");
-navigationBar("About","EN");
+navigationBar("About");
 ?>
     <h1>About Us</h1>
     <p>This is the about page of our website. Learn more about our company, our mission, and our team.</p>

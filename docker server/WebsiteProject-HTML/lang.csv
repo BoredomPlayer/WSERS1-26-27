@@ -1,0 +1,16 @@
+TextID;TextEN;TextDE
+HomepageWelcome;Welcome To Our Website;Wilkommen Zu Unser Website
+HomepageInfo;This is the home page of our website. Feel free to explore the different sections and learn more about what we have to offer. We provide a variety of products and services to meet your needs.;Dies ist die Startseite unserer Website. Schauen Sie sich gerne in den verschiedenen Rubriken um und erfahren Sie mehr über unser Angebot. Wir bieten eine Vielzahl von Produkten und Dienstleistungen an, die auf Ihre Bedürfnisse zugeschnitten sind.
+AboutTitle;About Us;Über Uns
+AboutInfo;This is the about page of our website. Learn more about our company, our mission, and our team.;Dies ist die „Über uns“-Seite unserer Website. Erfahren Sie mehr über unser Unternehmen, unsere Mission und unser Team.
+ContactTitle;Contact Us;Kontaktieren Sie Uns
+ContactInfo;This is the contact page of our website. If you have any questions or need assistance, please feel free to reach out to us using the contact form below or through the provided contact information. We are here to help and look forward to hearing from you.;Dies ist die Kontaktseite unserer Website. Wenn Sie Fragen haben oder Hilfe benötigen, können Sie sich gerne über das untenstehende Kontaktformular oder über die angegebenen Kontaktdaten an uns wenden. Wir helfen Ihnen gerne weiter und freuen uns darauf, von Ihnen zu hören.
+ContactFormTitle;Contact Form;Kontakt Form
+ContactFormPleaseName;Please input your name;Bitte geben sie ihre name ein
+ContactFormNamePH;Your Name;Ihr Name
+ContactFormProbPH;Your Complaint;Ihr Problem
+ContactFormResponseIntro;Welcome, ;Wilkommen, 
+ContactFormResponseL1;Your problem has been duly noted.;Ihr Problem wurde zur Kenntnis genommen.
+ContactFormResponseL2;Unfortunately, we have better things to do than fix your little first world problems...;Leider haben wir Besseres zu tun, als uns um deine kleinen Probleme der ersten Welt zu kümmern...
+ProductsPageProducts;'Jeans','Shorts','Socks','T-Shirt','Hoodie','Cowboy Hat';'Jeans', 'Shorts', 'Socken', 'T-Shirt', 'Kapuzenpullover', 'Cowboyhut'
+

@@ -11,10 +11,10 @@
 <body>
 <?php
 include_once("commonfile.php");
-navigationBar("Home","EN");
+navigationBar("Home");
 ?>
-    <h1>Welcome to Our Website</h1>
-    <p>This is the home page of our website. Feel free to explore the different sections and learn more about what we have to offer. We provide a variety of products and services to meet your needs.</p>
+    <h1><?= $translations["HomepageWelcome"] ?></h1>
+    <p><?= $translations["HomepageInfo"] ?></p>
 </body>
 
 </html>

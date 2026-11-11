@@ -9,7 +9,7 @@
 <body>
 <?php
 include_once("commonfile.php");
-navigationBar("Products","EN");
+navigationBar("Products");
 ?>
     <h1>Our Products</h1>
     <p>This is the products page of our website. Explore our range of high-quality products designed to meet your needs.</p>
