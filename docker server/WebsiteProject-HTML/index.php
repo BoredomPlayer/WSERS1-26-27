@@ -11,10 +11,15 @@
 <body>
 <?php
 include_once("commonfile.php");
-navigationBar("Home","EN");
+navigationBar("Home");
 ?>
+<<<<<<< HEAD
     <h1><?= $Translations["HomePageWelcome"] ?></h1>
     <p><?= $Translations["HomePageMainText"] ?></p>
+=======
+    <h1><?= $translations["HomepageWelcome"] ?></h1>
+    <p><?= $translations["HomepageInfo"] ?></p>
+>>>>>>> 27ee6312daf4003534840118126d7a2afa09d46c
 </body>
 
 </html>
