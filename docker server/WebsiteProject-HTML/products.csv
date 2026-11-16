@@ -1,2 +1,7 @@
-"ProductID";"ProductNameEN";"ProductNameDE";"ProductIMGSRC";"ProductPrice"
-"Jeans1";"Jeans";"Jeans";"Jeans.webp";"29.99"
+ProductID;ProductNameEN;ProductNameDE;ProductIMGSRC;ProductPrice
+Jeans1;Jeans;Jeans;images/Jeans.webp;29.99
+Shorts1;Shorts;Shorts;images/Shorts.jpg;24.99
+Socks1;Socks;Socken;images/Socks.webp;9.99
+Tshirt1;T-Shirt;T-Shirt;images/T-Shirt.jpg;19.99
+Hoodie1;Hoodie;Hoodie;images/Hoodie.webp;34.99
+Cowboyhat1;Cowboy Hat;Cowboyhut;images/Cowboy-Hat.webp;54.99
