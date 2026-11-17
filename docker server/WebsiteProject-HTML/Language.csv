@@ -7,6 +7,10 @@ NavBarContactBTN;Contact Us;Kontaktieren Sie Uns
 NavBarProductsBTN;Products;Produkten
 LangBarEN;English;Englisch
 LangBarDE;German;Deutsch
+LoginBTN;Login;Anmelden
+RegistrationBTN;Register;Registrieren
+AboutPageIntro;About Us;Über uns
+AboutPageMainText;This is the about page of our website. Learn more about our company, our mission, and our team.;Dies ist die Über uns-Seite unserer Website. Erfahren Sie mehr über unser Unternehmen, unsere Mission und unser Team.
 ContactPageIntro;Contact Us;Kontaktiren Sie Uns
 ContactPageInfo;This is the contact page of our website. If you have any questions or need assistance, please feel free to reach out to us using the contact form below or through the provided contact information. We are here to help and look forward to hearing from you.;Dies ist die Kontaktseite unserer Website. Wenn Sie Fragen haben oder Unterstützung benötigen, zögern Sie nicht, uns über das Kontaktformular unten oder über die bereitgestellten Kontaktdaten zu erreichen. Wir sind hier, um zu helfen und freuen uns darauf, von Ihnen zu hören.
 ContactPageFormStart;Contact Form;Kontakt Form
@@ -14,3 +18,15 @@ ContactPageFormName;Please type in your name:;Bitte geben Sie Ihren Namen ein:
 ContactPageFormNamePH;Your Name;Ihr Name
 ContactPageFormEmailPH;Your Email;Ihre Email
 ContactPageFormMessagePH;Your Message;Ihre Nachricht
+RegistrationForm;Registration Form;Registrierungsformular
+RegistrationFormName;Please enter your name:;Bitte geben Sie Ihren Namen ein:
+RegistrationFormNamePH;Your Name;Ihr Name
+RegistrationFormEmail;Please enter your email:;Bitte geben Sie Ihre Email ein:
+RegistrationFormEmailPH;Your Email;Ihre Email
+RegistrationFormPassword;Please enter your password:;Bitte geben Sie Ihr Passwort ein:
+RegistrationFormPasswordPH;Your Password;Ihr Passwort
+RegistrationFormPasswordConfirmation;Please confirm your password:;Bitte bestätigen Sie Ihr Passwort:
+RegistrationFormPasswordConfirmationPH;Confirm Password;Passwort bestätigen
+RegistrationFormAge;Please enter your age:;Bitte geben Sie Ihr Alter ein:
+RegistrationFormGender;Please select your gender:;Bitte wählen Sie Ihr Geschlecht:
+RegisterFormSubmit;Register;Registrieren

@@ -25,6 +25,7 @@ while (!feof($fileTranslations)) {
 
 
 
+
 ?>
 <?php
         function navigationBar($location)
@@ -34,6 +35,10 @@ global $Translations;
     
             ?>
     <nav>
+        <ul id="login-link">
+            <li><a  href="login.php?lang=<?= $lang?>" <?php if ($location=="Login") echo 'class="active"'; else echo 'class="inactive"'; ?>> <?= $Translations["LoginBTN"]?></a></li>
+            <li><a href="registration.php?lang=<?= $lang?>" <?php if ($location=="Registration") echo 'class="active"'; else echo 'class="inactive"'; ?>> <?= $Translations["RegistrationBTN"]?></a></li>
+        </ul>
         <ul id="main-menu">
             <li><a href="index.php?lang=<?= $lang?>" <?php if ($location=="Home") echo 'class="active"'; else echo 'class="inactive"'; ?>> <?= $Translations["NavBarHomeBTN"]?></a></li>
             <li><a href="about.php?lang=<?= $lang?>" <?php if ($location=="About") echo 'class="active"'; else echo 'class="inactive"'; ?>> <?= $Translations["NavBarAboutBTN"]?></a></li>

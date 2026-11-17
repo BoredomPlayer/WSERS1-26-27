@@ -20,6 +20,38 @@ nav{
     text-decoration: none;
 }
 
+#login-link{
+    display: inline-flex;
+    list-style: none;
+    justify-content: space-between;
+    box-sizing: border-box;
+    border: 25px solid #77e755;
+    border-radius: 25px;
+    padding: 20px;
+    margin: 0;
+    width: 20%;
+    height: 20px;
+    background-color: #77e755;
+    text-decoration: none;
+    text-align: center;
+}
+
+#RegistrationForm{
+    display: flex;
+    flex-direction: column;
+    align-items: vertical;
+    justify-content: center;
+    background-color: #12d4bb;
+    text-align: center;
+    width: 280px;
+    height: 320px;
+    border-radius: 5px;
+    padding: 0 15px 15px;
+    margin: 15px;
+    border-style: solid;
+    border-width: 1px;
+}
+
 nav ul li:hover{
     font-size: 16.265px;
     font-weight: bold;
