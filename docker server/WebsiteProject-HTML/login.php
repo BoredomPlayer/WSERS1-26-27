@@ -15,7 +15,7 @@ navigationBar("Login");
 if (isset($_POST["username"],$_POST["password"])){
     $fileUsers= fopen("Users.csv","r");
     $flagUserLoggedIn =false;
-    print("POST is set");
+    print("POST is set! ");
 
     while (!feof($fileUsers)){
 
@@ -33,21 +33,21 @@ if (isset($_POST["username"],$_POST["password"])){
         }
     }
     if ($flagUserLoggedIn){
-    print("Username and password are matching. Welcome back to our website!");
+    print$Translations['LoginCorrect'];
 }
 else{
-    print("Username or Password Incorrect! Try again");
+    print$Translations['LoginWrong'];
 }   
 }
  
 
 ?>
     
-<h1>Login form</h1>
+<h1><?= $Translations["LoginFormTitle"] ?></h1>
 
 <form method="POST" id="userForm">
-    <div>Username: <input type="text" name="username" required></div>
-    <div>Password: <input type="password" name="password"></div>
+    <div><?= $Translations["LoginFormUsername"] ?> <input type="text" name="username" required></div>
+    <div><?= $Translations["LoginFormPassword"] ?><input type="password" name="password"></div>
     <button type="submit">Log In</button>
 </form>
 

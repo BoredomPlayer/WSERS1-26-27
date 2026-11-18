@@ -30,4 +30,9 @@ RegistrationFormPasswordConfirmationPH;Confirm Password;Passwort bestätigen
 RegistrationFormAge;Please enter your age:;Bitte geben Sie Ihr Alter ein:
 RegistrationFormGender;Please select your gender:;Bitte wählen Sie Ihr Geschlecht:
 RegisterFormSubmit;Register;Registrieren
-RegistrationFormUsername;Please enter a Username:;Bitte geben Sie ein Benutzername ein:
+RegistrationFormUsername;Please enter a Username:;Bitte geben Sie ein Benutzername ein
+LoginUsername;Username;Benutzername
+LoginPassword;Password;Passwort
+LoginWrong;Username or Password Incorrect! Please try again.;Benutzername oder Passwort ist falsch! Bitte versuchen sie erneut.
+LoginCorrect;Username and password are matching. Welcome back to our website!;Benutzername und Passwort stimmen. Wilkommen zurück zu unser Website!
+LoginFormTitle;Login;Anmelden
