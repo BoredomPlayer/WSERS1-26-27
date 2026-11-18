@@ -19,7 +19,6 @@ ContactPageFormNamePH;Your Name;Ihr Name
 ContactPageFormEmailPH;Your Email;Ihre Email
 ContactPageFormMessagePH;Your Message;Ihre Nachricht
 RegistrationForm;Registration Form;Registrierungsformular
-RegistrationFormUserName;Please enter your Username:;Bitte geben sie ein benutzername ein:;
 RegistrationFormName;Please enter your name:;Bitte geben Sie Ihren Namen ein:
 RegistrationFormNamePH;Your Name;Ihr Name
 RegistrationFormEmail;Please enter your email:;Bitte geben Sie Ihre Email ein:
@@ -31,3 +30,4 @@ RegistrationFormPasswordConfirmationPH;Confirm Password;Passwort bestätigen
 RegistrationFormAge;Please enter your age:;Bitte geben Sie Ihr Alter ein:
 RegistrationFormGender;Please select your gender:;Bitte wählen Sie Ihr Geschlecht:
 RegisterFormSubmit;Register;Registrieren
+RegistrationFormUsername;Please enter a Username:;Bitte geben Sie ein Benutzername ein:
