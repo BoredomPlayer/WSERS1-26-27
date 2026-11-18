@@ -19,6 +19,7 @@ ContactPageFormNamePH;Your Name;Ihr Name
 ContactPageFormEmailPH;Your Email;Ihre Email
 ContactPageFormMessagePH;Your Message;Ihre Nachricht
 RegistrationForm;Registration Form;Registrierungsformular
+RegistrationFormUserName;Please enter your Username:;Bitte geben sie ein benutzername ein:;
 RegistrationFormName;Please enter your name:;Bitte geben Sie Ihren Namen ein:
 RegistrationFormNamePH;Your Name;Ihr Name
 RegistrationFormEmail;Please enter your email:;Bitte geben Sie Ihre Email ein:
