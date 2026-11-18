@@ -27,8 +27,8 @@ if(isset($_POST["username"], $_POST["email"], $_POST["fullname"], $_POST["passwo
                 $userisOKtoBeCreated=false;
                 print("The username is already taken. Please choose a different username.");
                 break;
-            }
-        else if ($oneUserArray[2] == $_POST["email"]) {
+            };
+            if ($oneUserArray[2] == $_POST["email"]) {
                 $userisOKtoBeCreated=false;
                 print("The email is already registered. Please use a different email.");
                 break;

@@ -15,6 +15,7 @@ navigationBar("Login");
 if (isset($_POST["username"],$_POST["password"])){
     $fileUsers= fopen("Users.csv","r");
     $flagUserLoggedIn =false;
+    print("POST is set");
 
     while (!feof($fileUsers)){
 
@@ -23,19 +24,22 @@ if (isset($_POST["username"],$_POST["password"])){
 
         if (count($currentUserData) == 6){
 
-            if(($_POST["username"]==$currentUserData[0]) && (password_verify($_POST["password"],$currentUserData[1]))){
-                $flagUserLoggedIn="true";
+            if(($_POST["username"]==$currentUserData[0]) && (password_verify($_POST["password"],$currentUserData[1]))
+                )
+            {
+                $flagUserLoggedIn=true;
                 break;
             }
         }
     }
-}
-if ($flagUserLoggedIn=true){
+    if ($flagUserLoggedIn){
     print("Username and password are matching. Welcome back to our website!");
 }
-else if ($flagUserLoggedIn=false){
+else{
     print("Username or Password Incorrect! Try again");
-}    
+}   
+}
+ 
 
 ?>
     
