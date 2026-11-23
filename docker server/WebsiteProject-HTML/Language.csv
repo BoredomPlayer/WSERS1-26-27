@@ -36,3 +36,5 @@ LoginPassword;Password;Passwort
 LoginWrong;Username or Password Incorrect! Please try again.;Benutzername oder Passwort ist falsch! Bitte versuchen sie erneut.
 LoginCorrect;Username and password are matching. Welcome back to our website!;Benutzername und Passwort stimmen. Wilkommen zurück zu unser Website!
 LoginFormTitle;Login;Anmelden
+ProductsTitle;Our Products;Unsere Produkte
+ProductsIntro;This is the products page of our website. Explore our range of high-quality products designed to meet your needs.;Dies ist die Produkteseite unserer Website. Entdecken Sie unser Sortiment an hochwertigen Produkten, die auf Ihre Bedürfnisse zugeschnitten sind.

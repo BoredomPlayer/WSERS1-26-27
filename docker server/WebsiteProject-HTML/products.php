@@ -11,22 +11,45 @@
 include_once("commonfile.php");
 navigationBar("Products");
 ?>
-    <h1>Our Products</h1>
-    <p>This is the products page of our website. Explore our range of high-quality products designed to meet your needs.</p>
+    <h1><?= $Translations["ProductsTitle"]?></h1>
+    <p><?= $Translations["ProductsIntro"]?></p>
     <?php
-    $Products=["Jeans","Shorts","Socks","T-Shirt","Hoodie","Cowboy Hat"];
-    $ProductsSRC=["images/jeans.webp","images/Shorts.jpg","images/Socks.webp","images/T-Shirt.jpg","images/Hoodie.webp","images/Cowboy-Hat.webp"];
-    $ProductsPrice=[29.99, 24.99, 9.99, 19.99,34.99, 54.99];
+
+    $ProductsName=[];
+    $ProductsPrice=[];
+    $ProductsSRC=[];
+
+    $FileProducts=fopen("Products.csv","r");
+
+   while (!feof($FileProducts)) {
+    $anotherLineOfProducts = fgets($FileProducts);
+    $oneProductArray = explode(";", $anotherLineOfProducts);
+
+    if (count($oneProductArray) ==5) {
+        if ($lang=="EN"){
+            $ProductsName[$oneProductArray[0]] = $oneProductArray[1];
+        }
+        else if ($lang=="DE"){
+            $ProductsName[$oneProductArray[0]] = $oneProductArray[2];
+        }
+        $ProductsSRC[$oneProductArray[0]] = $oneProductArray[3];
+        $ProductsPrice[$oneProductArray[0]] = $oneProductArray[4];
+    }
+    if (count($oneProductArray) !=5) {
+        print("Error: The product data is not in the correct format.");
+    }
+}
     ?>
 
     <div class="AllItems">
     <?php
-    for ($i=1;$i<count($Products);$i++)
+    for ($i=1;$i<count($ProductsName);$i++)
         {
+            global $ProductsName, $ProductsPrice, $ProductsSRC;
     ?>
     <div id="product">
-    <div><?= $Products[$i]?></div>
-    <img src="<?= $ProductsSRC[$i]?>" alt="<?= $Products[$i]?>" width="320px" height="320px">
+    <div><?= $ProductsName[$i]?></div>
+    <img src="<?= $ProductsSRC[$i]?>" alt="<?= $ProductsName[$i]?>" width="320px" height="320px">
     <div>$<?= $ProductsPrice[$i]?></div>
     </div>
     <?php
