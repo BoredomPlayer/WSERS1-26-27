@@ -1,7 +1,8 @@
-ProductID;ProductNameEN;ProductNameDE;ProductIMGSRC;ProductPrice
-1;Jeans;Jeans;images/Jeans.webp;29.99
-2;Shorts;Shorts;images/Shorts.jpg;24.99
-3;Socks;Socken;images/Socks.webp;9.99
-4;T-Shirt;T-Shirt;images/T-Shirt.jpg;19.99
-5;Hoodie;Hoodie;images/Hoodie.webp;34.99
-6;Cowboy Hat;Cowboyhut;images/Cowboy-Hat.webp;54.99
+ProductID;ProductNameEN;ProductNameDE;ProductIMGSRC;ProductPrice;IsForSale;Stock;DescriptionEN;DescriptionDE
+1;Jeans;Jeans;images/Jeans.webp;29.99;true;10;Comfortable denim jeans;Bequeme Denim-Hosen
+2;Shorts;Shorts;images/Shorts.jpg;24.99;true;15;Casual shorts for everyday wear;Casual-Hosen für den Alltag
+3;Socks;Socken;images/Socks.webp;9.99;true;20;Comfortable cotton socks;Bequeme Baumwoll-Socken
+4;T-Shirt;T-Shirt;images/T-Shirt.jpg;19.99;true;25;Classic t-shirt for casual occasions;Klassisches T-Shirt für alltägliche Anlässe
+5;Hoodie;Hoodie;images/Hoodie.webp;34.99;true;12;Warm and cozy hoodie;Warmer und gemütlicher Hoodie
+6;Cowboy Hat;Cowboyhut;images/Cowboy-Hat.webp;54.99;true;5;Stylish cowboy hat;Stilvolle Cowboy-Hut
+7;Leather Jacket;Lederjacke;images/Leather-Jacket.webp;99.99;true;8;Premium leather jacket for a rugged look;Premium-Lederjacke für einen robusten Look

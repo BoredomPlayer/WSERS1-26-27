@@ -18,6 +18,9 @@ navigationBar("Products");
     $ProductsName=[];
     $ProductsPrice=[];
     $ProductsSRC=[];
+    $ProductsDesc=[];
+    $ProductsIsForSale=[];
+    $ProductsStock=[];
 
     $FileProducts=fopen("Products.csv","r");
 
@@ -25,18 +28,22 @@ navigationBar("Products");
     $anotherLineOfProducts = fgets($FileProducts);
     $oneProductArray = explode(";", $anotherLineOfProducts);
 
-    if (count($oneProductArray) ==5) {
+    if (count($oneProductArray) ==9) {
         if ($lang=="EN"){
             $ProductsName[$oneProductArray[0]] = $oneProductArray[1];
+            $ProductsDesc[$oneProductArray[0]] = $oneProductArray[7];
         }
         else if ($lang=="DE"){
             $ProductsName[$oneProductArray[0]] = $oneProductArray[2];
+            $ProductsDesc[$oneProductArray[0]] = $oneProductArray[8];
         }
         $ProductsSRC[$oneProductArray[0]] = $oneProductArray[3];
         $ProductsPrice[$oneProductArray[0]] = $oneProductArray[4];
+        $ProductsIsForSale[$oneProductArray[0]] = $oneProductArray[5];
+        $ProductsStock[$oneProductArray[0]] = $oneProductArray[6];
     }
-    if (count($oneProductArray) !=5) {
-        print("Error: The product data is not in the correct format.");
+    if (count($oneProductArray) !=9) {
+        print("Error: A product(s) data is formatted incorrectly, please contact the website administrator.");
     }
 }
     ?>
@@ -45,15 +52,20 @@ navigationBar("Products");
     <?php
     for ($i=1;$i<count($ProductsName);$i++)
         {
-            global $ProductsName, $ProductsPrice, $ProductsSRC;
+            global $ProductsName, $ProductsPrice, $ProductsSRC, $ProductsIsForSale, $ProductsStock, $ProductsDesc;
+            if ($ProductsIsForSale[$i]!="true" || $ProductsIsForSale[$i] == null || $ProductsIsForSale== "" || $ProductsStock[$i]<=0 || $ProductsStock[$i]==null || $ProductsStock[$i]=="") {
+            continue;
+            }
+            else{
     ?>
     <div id="product">
     <div><?= $ProductsName[$i]?></div>
-    <img src="<?= $ProductsSRC[$i]?>" alt="<?= $ProductsName[$i]?>" width="320px" height="320px">
+    <img class="product-image" src="<?= $ProductsSRC[$i]?>" alt="<?= $ProductsName[$i]?>" width="320px" height="320px">
     <div>$<?= $ProductsPrice[$i]?></div>
+    <div><?= $ProductsDesc[$i]?></div>
     </div>
     <?php
-        }
+        } }
     ?>
     </div>
 </body>
