@@ -61,7 +61,7 @@ navigationBar("Products");
     <div id="product">
     <div><?= $ProductsName[$i]?></div>
     <img class="product-image" src="<?= $ProductsSRC[$i]?>" alt="<?= $ProductsName[$i]?>" width="320px" height="320px">
-    <div>$<?= $ProductsPrice[$i]?></div>
+    <div>€<?= $ProductsPrice[$i]?></div>
     <div><?= $ProductsDesc[$i]?></div>
     </div>
     <?php

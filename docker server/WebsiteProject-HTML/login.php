@@ -46,8 +46,8 @@ else{
 <h1><?= $Translations["LoginFormTitle"] ?></h1>
 
 <form method="POST" id="userForm">
-    <div><?= $Translations["LoginFormUsername"] ?> <input type="text" name="username" required></div>
-    <div><?= $Translations["LoginFormPassword"] ?><input type="password" name="password"></div>
+    <div><?= $Translations["LoginUsername"] ?> <input type="text" name="username" required></div>
+    <div><?= $Translations["LoginPassword"] ?><input type="password" name="password"></div>
     <button type="submit">Log In</button>
 </form>
 
