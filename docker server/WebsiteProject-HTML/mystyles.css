@@ -196,13 +196,13 @@ input[type="button"]:active {
 
 .AllItems {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
     width: min(calc(100% - 32px), 1120px);
     margin: 32px auto 64px;
 }
 
-#product {
+.product {
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -215,12 +215,12 @@ input[type="button"]:active {
     transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-#product:hover {
+.product:hover {
     transform: translateY(-4px);
     box-shadow: 0 14px 30px rgb(31 41 55 / 12%);
 }
 
-#product > div {
+.product > div {
     width: 100%;
     margin: 0;
     padding: 10px 16px;
@@ -231,7 +231,7 @@ input[type="button"]:active {
     text-align: left;
 }
 
-#product > div:first-child {
+.product > div:first-child {
     min-height: 58px;
     border-bottom: 1px solid var(--border);
     color: var(--navy);
@@ -239,7 +239,7 @@ input[type="button"]:active {
     font-weight: 700;
 }
 
-#product > div:nth-child(3) {
+.product > div:nth-child(3) {
     color: var(--accent-dark);
     font-size: 1.15rem;
     font-weight: 700;
@@ -256,10 +256,6 @@ input[type="button"]:active {
 @media (max-width: 1100px) {
     nav {
         grid-template-columns: 180px 1fr 150px;
-    }
-
-    .AllItems {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 

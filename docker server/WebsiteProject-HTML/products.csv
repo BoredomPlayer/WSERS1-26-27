@@ -1,19 +1,19 @@
-ProductID;ProductNameEN;ProductNameDE;ProductIMGSRC;ProductPrice;IsForSale;Stock;DescriptionEN;DescriptionDE
-1;Jeans;Jeans;images/Jeans.webp;29.99;true;10;Comfortable denim jeans;Bequeme Denim-Hosen
-2;Shorts;Shorts;images/Shorts.jpg;24.99;true;15;Casual shorts for everyday wear;Casual-Hosen für den Alltag
-3;Socks;Socken;images/Socks.webp;9.99;false;20;Comfortable cotton socks;Bequeme Baumwoll-Socken
-4;T-Shirt;T-Shirt;images/T-Shirt.jpg;19.99;true;25;Classic t-shirt for casual occasions;Klassisches T-Shirt für alltägliche Anlässe
-5;Hoodie;Hoodie;images/Hoodie.webp;34.99;true;12;Warm and cozy hoodie;Warmer und gemütlicher Hoodie
-6;Cowboy Hat;Cowboyhut;images/Cowboy-Hat.webp;54.99;true;5;Stylish cowboy hat;Stilvolle Cowboy-Hut
-7;Leather Jacket;Lederjacke;images/Leather-Jacket.webp;99.99;true;8;Premium leather jacket for a rugged look;Premium-Lederjacke für einen robusten Look
-8;Sneakers;Sneakers;images/Sneakers.webp;79.99;true;18;Trendy sneakers for everyday wear;Trendige Sneakers für den Alltag
-9;Backpack;Rucksack;images/Backpack.webp;49.99;false;10;Durable backpack for all your essentials;Robuster Rucksack für alle Ihre Essentials
-10;Wristwatch;Uhr;images/Watch.jpg;199.99;true;7;Elegant wristwatch for any occasion;Elegante Armbanduhr für jeden Anlass
-11;Sunglasses;Sonnenbrille;images/Sunglasses.webp;29.99;true;15;Stylish sunglasses for sunny days;Stilvolle Sonnenbrille für sonnige Tage
-12;Belt;Gürtel;images/Belt.webp;19.99;true;20;Classic leather belt for everyday wear;Klassischer Ledergürtel für den Alltag
-13;Beanie;Mütze;images/Beanie.jpg;14.99;true;25;Warm beanie for cold weather;Warme Mütze für kaltes Wetter
-14;Scarf;Schal;images/Scarf.webp;24.99;true;18;Cozy scarf for chilly days;Gemütlicher Schal für kalte Tage
-15;Gloves;Handschuhe;images/Gloves.webp;19.99;false;22;Warm gloves for winter;Warme Handschuhe für den Winter
-16;Wallet;Geldbörse;images/Wallet.jpg;39.99;true;10;Stylish wallet for your essentials;Stilvolle Geldbörse für Ihre Essentials
-17;Boots;Stiefel;images/Boots.webp;89.99;true;12;Durable boots for outdoor adventures;Robuste Stiefel für Outdoor-Abenteuer
-18;Tracksuit;Trainingsanzug;images/Tracksuit.webp;59.99;true;15;Comfortable tracksuit for workouts;Bequemer Trainingsanzug für Workouts
+NameOfProduct;ProductNameEN;ProductNameDE;ProductIMGSRC;ProductPrice;IsForSale;Stock;DescriptionEN;DescriptionDE
+Jeans;Jeans;Jeans;images/Jeans.webp;29.99;true;10;Comfortable denim jeans;Bequeme Denim-Hosen
+Shorts;Shorts;Shorts;images/Shorts.jpg;24.99;true;15;Casual shorts for everyday wear;Casual-Hosen für den Alltag
+Socks;Socken;Socken;images/Socks.webp;9.99;false;20;Comfortable cotton socks;Bequeme Baumwoll-Socken
+T-Shirt;T-Shirt;T-Shirt;images/T-Shirt.jpg;19.99;true;25;Classic t-shirt for casual occasions;Klassisches T-Shirt für alltägliche Anlässe
+Hoodie;Hoodie;Hoodie;images/Hoodie.webp;34.99;true;12;Warm and cozy hoodie;Warmer und gemütlicher Hoodie
+Cowboy Hat;Cowboyhut;Cowboyhut;images/Cowboy-Hat.webp;54.99;true;5;Stylish cowboy hat;Stilvolle Cowboy-Hut
+Leather-Jacket;Leather Jacket;Lederjacke;images/Leather-Jacket.webp;99.99;true;8;Premium leather jacket for a rugged look;Premium-Lederjacke für einen robusten Look
+Shoes-Sneakers;Sneakers;Sneakers;images/Sneakers.webp;79.99;true;18;Trendy sneakers for everyday wear;Trendige Sneakers für den Alltag
+Backpack-Simple;Backpack;Rucksack;images/Backpack.webp;49.99;false;10;Durable backpack for all your essentials;Robuster Rucksack für alle Ihre Essentials
+Wristwatch-Elegant;Wristwatch;Uhr;images/Watch.jpg;199.99;true;7;Elegant wristwatch for any occasion;Elegante Armbanduhr für jeden Anlass
+Sunglasses-Designer;Sunglasses;Sonnenbrille;images/Sunglasses.webp;29.99;true;15;Stylish sunglasses for sunny days;Stilvolle Sonnenbrille für sonnige Tage
+Belt-Leather;Belt;Gürtel;images/Belt.webp;19.99;true;20;Classic leather belt for everyday wear;Klassischer Ledergürtel für den Alltag
+Beanie-Classic;Beanie;Mütze;images/Beanie.jpg;14.99;true;25;Warm beanie for cold weather;Warme Mütze für kaltes Wetter
+Scarf-Cozy;Scarf;Schal;images/Scarf.webp;24.99;true;18;Cozy scarf for chilly days;Gemütlicher Schal für kalte Tage
+Gloves-Warm;Gloves;Handschuhe;images/Gloves.webp;19.99;false;22;Warm gloves for winter;Warme Handschuhe für den Winter
+Wallet-Stylish;Wallet;Geldbörse;images/Wallet.jpg;39.99;true;10;Stylish wallet for your essentials;Stilvolle Geldbörse für Ihre Essentials
+Boots-Durable;Boots;Stiefel;images/Boots.webp;89.99;true;12;Durable boots for outdoor adventures;Robuste Stiefel für Outdoor-Abenteuer
+Tracksuit-Comfortable;Tracksuit;Trainingsanzug;images/Tracksuit.webp;59.99;true;15;Comfortable tracksuit for workouts;Bequemer Trainingsanzug für Workouts

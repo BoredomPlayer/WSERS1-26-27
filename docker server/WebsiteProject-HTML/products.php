@@ -13,59 +13,57 @@ navigationBar("Products");
 ?>
     <h1><?= $Translations["ProductsTitle"]?></h1>
     <p><?= $Translations["ProductsIntro"]?></p>
+    <form>
+        <select name="OptionToCompare">
+            <option value="0">Equal</option>
+            <option value="1">Greater than</option>
+            <option value="2">Less than</option>
+        </select>
+        <input name="PriceToCompareAgainst" type="number" step="0.01" placeholder="Enter price">
+        <button type="submit">Filter</button>
+    </form>
     <?php
 
-    $ProductsName=[];
-    $ProductsPrice=[];
-    $ProductsSRC=[];
-    $ProductsDesc=[];
-    $ProductsIsForSale=[];
-    $ProductsStock=[];
 
     $FileProducts=fopen("Products.csv","r");
 
-   while (!feof($FileProducts)) {
-    $anotherLineOfProducts = fgets($FileProducts);
-    $oneProductArray = explode(";", $anotherLineOfProducts);
+    fgets($FileProducts);
+    $priceInput = $_GET["PriceToCompareAgainst"] ?? null;
+    $hasValidPrice = $priceInput !== null
+        && $priceInput !== ""
+        && (float)$priceInput !== 0.0;
 
-    if (count($oneProductArray) ==9) {
-        if ($lang=="EN"){
-            $ProductsName[$oneProductArray[0]] = $oneProductArray[1];
-            $ProductsDesc[$oneProductArray[0]] = $oneProductArray[7];
-        }
-        else if ($lang=="DE"){
-            $ProductsName[$oneProductArray[0]] = $oneProductArray[2];
-            $ProductsDesc[$oneProductArray[0]] = $oneProductArray[8];
-        }
-        $ProductsSRC[$oneProductArray[0]] = $oneProductArray[3];
-        $ProductsPrice[$oneProductArray[0]] = $oneProductArray[4];
-        $ProductsIsForSale[$oneProductArray[0]] = $oneProductArray[5];
-        $ProductsStock[$oneProductArray[0]] = $oneProductArray[6];
-    }
-    if (count($oneProductArray) !=9) {
-        print("Error: A product(s) data is formatted incorrectly, please contact the website administrator.");
-    }
-}
     ?>
-
     <div class="AllItems">
     <?php
-    for ($i=1;$i<count($ProductsName);$i++)
-        {
-            global $ProductsName, $ProductsPrice, $ProductsSRC, $ProductsIsForSale, $ProductsStock, $ProductsDesc;
-            if ($ProductsIsForSale[$i]!="true" || $ProductsIsForSale[$i] == null || $ProductsIsForSale== "" || $ProductsStock[$i]<=0 || $ProductsStock[$i]==null || $ProductsStock[$i]=="") {
-            continue;
-            }
-            else{
-    ?>
-    <div id="product">
-    <div><?= $ProductsName[$i]?></div>
-    <img class="product-image" src="<?= $ProductsSRC[$i]?>" alt="<?= $ProductsName[$i]?>" width="320px" height="320px">
-    <div>€<?= $ProductsPrice[$i]?></div>
-    <div><?= $ProductsDesc[$i]?></div>
+
+   while (!feof($FileProducts)) {
+    $NewLineOfProducts = fgets($FileProducts);
+    $oneProductArrayItems = explode(";",$NewLineOfProducts);
+    if (count($oneProductArrayItems) == 9){
+
+    if ($hasValidPrice && isset($_GET["OptionToCompare"])) {
+        $option = $_GET["OptionToCompare"];
+        $price = (float)$priceInput;
+        $productPrice = floatval($oneProductArrayItems[4]);
+
+        if (($option == "0" && $productPrice != $price) ||
+            ($option == "1" && $productPrice <= $price) ||
+            ($option == "2" && $productPrice >= $price)) {
+            continue; // Skip this product if it doesn't match the filter
+        }
+    }
+
+   ?>
+   <div class="product">
+    <div><?php if ($lang=="EN") { echo $oneProductArrayItems[1];} else {echo $oneProductArrayItems[2];} ?></div>
+    <img class="product-image" src="<?= $oneProductArrayItems[3] ?>" alt="<?= $oneProductArrayItems[0] ?>">
+    <div><?= $oneProductArrayItems[4] ?>$</div>
+    <div>Stock: <?= $oneProductArrayItems[6] ?></div>
+    <div><?php if ($lang == "EN") { echo $oneProductArrayItems[7]; } else { echo $oneProductArrayItems[8]; } ?></div>
     </div>
     <?php
-        } }
+    } }
     ?>
     </div>
 </body>
