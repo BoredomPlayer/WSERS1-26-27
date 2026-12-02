@@ -40,7 +40,7 @@ navigationBar("Products");
    while (!feof($FileProducts)) {
     $NewLineOfProducts = fgets($FileProducts);
     $oneProductArrayItems = explode(";",$NewLineOfProducts);
-    if (count($oneProductArrayItems) == 9){
+    if (count($oneProductArrayItems) == 8){
 
     if ($hasValidPrice && isset($_GET["OptionToCompare"])) {
         $option = $_GET["OptionToCompare"];
@@ -59,8 +59,8 @@ navigationBar("Products");
     <div><?php if ($lang=="EN") { echo $oneProductArrayItems[1];} else {echo $oneProductArrayItems[2];} ?></div>
     <img class="product-image" src="<?= $oneProductArrayItems[3] ?>" alt="<?= $oneProductArrayItems[0] ?>">
     <div><?= $oneProductArrayItems[4] ?>$</div>
-    <div>Stock: <?= $oneProductArrayItems[6] ?></div>
-    <div><?php if ($lang == "EN") { echo $oneProductArrayItems[7]; } else { echo $oneProductArrayItems[8]; } ?></div>
+    <div>Stock: <?= $oneProductArrayItems[5] ?></div>
+    <div><?php if ($lang == "EN") { echo $oneProductArrayItems[6]; } else { echo $oneProductArrayItems[7]; } ?></div>
     </div>
     <?php
     } }
