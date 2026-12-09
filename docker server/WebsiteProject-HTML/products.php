@@ -14,12 +14,14 @@ navigationBar("Products");
     <h1><?= $Translations["ProductsTitle"]?></h1>
     <p><?= $Translations["ProductsIntro"]?></p>
     <form>
+        <input type="hidden" name="lang" value="<?= htmlspecialchars($lang, ENT_QUOTES, 'UTF-8') ?>">
+        <?php $selectedOption = $_GET["OptionToCompare"] ?? ""; ?>
         <select name="OptionToCompare">
-            <option value="0">Equal</option>
-            <option value="1">Greater than</option>
-            <option value="2">Less than</option>
+            <option value="0" <?= $selectedOption == "0" ? "selected" : "" ?>>Equal</option>
+            <option value="1" <?= $selectedOption == "1" ? "selected" : "" ?>>Greater than</option>
+            <option value="2" <?= $selectedOption == "2" ? "selected" : "" ?>>Less than</option>
         </select>
-        <input name="PriceToCompareAgainst" type="number" step="0.01" placeholder="Enter price">
+        <input name="PriceToCompareAgainst" type="number" step="0.01" placeholder="Enter price" value="<?= htmlspecialchars($_GET["PriceToCompareAgainst"] ?? "", ENT_QUOTES, 'UTF-8') ?>">
         <button type="submit">Filter</button>
     </form>
     <?php

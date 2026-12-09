@@ -32,6 +32,11 @@ while (!feof($fileTranslations)) {
         {
 global $lang;
 global $Translations;
+
+$englishLanguageQuery = $_GET;
+$englishLanguageQuery['lang'] = 'EN';
+$germanLanguageQuery = $_GET;
+$germanLanguageQuery['lang'] = 'DE';
     
             ?>
     <nav>
@@ -46,8 +51,8 @@ global $Translations;
             <li><a href="products.php?lang=<?= $lang?>" <?php if ($location=="Products") echo 'class="active"'; else echo 'class="inactive"'; ?>> <?= $Translations["NavBarProductsBTN"]?></a></li>
         </ul>
         <ul id="lang-menu">
-            <li> <a <?php if ($lang == "EN") echo 'class="active"'; else echo 'class="inactive"'; ?> href="?lang=EN"> <?= $Translations["LangBarEN"]?> </a> </li>
-            <li> <a <?php if ($lang == "DE") echo 'class="active"'; else echo 'class="inactive"'; ?> href="?lang=DE"> <?= $Translations["LangBarDE"]?> </a> </li>
+            <li> <a <?php if ($lang == "EN") echo 'class="active"'; else echo 'class="inactive"'; ?> href="?<?= htmlspecialchars(http_build_query($englishLanguageQuery), ENT_QUOTES, 'UTF-8') ?>"> <?= $Translations["LangBarEN"]?> </a> </li>
+            <li> <a <?php if ($lang == "DE") echo 'class="active"'; else echo 'class="inactive"'; ?> href="?<?= htmlspecialchars(http_build_query($germanLanguageQuery), ENT_QUOTES, 'UTF-8') ?>"> <?= $Translations["LangBarDE"]?> </a> </li>
         </ul>
     </nav>
             <?php
